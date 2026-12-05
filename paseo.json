@@ -1,0 +1,12 @@
+{
+  "worktree": {
+    "setup": ["nix develop -c bun install --frozen-lockfile"]
+  },
+  "scripts": {
+    "build": { "command": "nix develop -c bun run build" },
+    "dev": {
+      "type": "service",
+      "command": "nix develop -c bun run dev --host \"$HOST\" --port \"$PASEO_PORT\""
+    }
+  }
+}
